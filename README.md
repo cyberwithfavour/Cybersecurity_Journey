@@ -1,126 +1,73 @@
-# 🛡️ Cybersecurity Journey – Okanu Favour
+# Cybersecurity Journey
 
-> **From Beginner to SOC Analyst | 90-Day Cybersecurity Journey**
+Welcome to my cybersecurity learning repository. This repository documents my learning journey, practical exercises, technical notes, and progress as I develop my skills in cybersecurity, with a focus on Security Operations (SOC) and threat detection.
 
-Welcome to my cybersecurity portfolio!
+## About This Repository
 
-I'm **Okanu Favour**, an aspiring **SOC (Security Operations Center) Analyst** documenting my journey as I build practical cybersecurity skills, prepare for industry certifications, and develop hands-on projects.
+I created this repository to document my development as an aspiring cybersecurity professional. It contains learning notes, practical exercises, weekly activities, and reflections from my cybersecurity training.
 
-This repository serves as my learning journal, where I document my daily progress, practical exercises, reflections, and weekly milestones.
+My goal is to build a strong technical foundation and develop practical skills that can be applied in real-world security environments.
 
----
+## Learning Goals
 
-# 🎯 My Goals
+- Build a strong foundation in cybersecurity.
+- Develop practical SOC analysis and incident response skills.
+- Understand security monitoring, threat detection, and investigation.
+- Gain experience with cybersecurity tools and techniques.
+- Prepare for entry-level cybersecurity opportunities.
+- Continue developing my knowledge of cloud security.
 
-- Earn CompTIA Security+ (SY0-701)
-- Build a strong cybersecurity portfolio
-- Develop practical SOC Analyst skills
-- Gain hands-on experience with security tools
-- Prepare for a Master's degree in Cybersecurity in the UK
-- Secure an entry-level SOC Analyst role
-
----
-
-# 📚 Current Learning Roadmap
-
-## Certifications
-
-- ✅ ISC2 Certified in Cybersecurity 
-- 🔄 CompTIA Security+ (SY0-701)
-- 📅 Microsoft SC-900 (Planned)
-
----
-
-# 🧠 Skills I'm Developing
+## Areas of Learning
 
 - Networking Fundamentals
-- Linux Administration
-- Windows Security
-- Identity & Access Management (IAM)
+- Linux and Windows Security
+- Identity and Access Management (IAM)
 - Cryptography
-- Malware Analysis
+- Vulnerability Assessment
 - Security Operations (SOC)
 - Incident Response
 - Log Analysis
-- Microsoft Sentinel
 - Threat Hunting
 - Cloud Security
 
----
+## Repository Structure
 
-# 📂 Repository Structure
+The repository is organised by learning weeks.
 
 ```text
-Cybersecurity_Journey
+Cybersecurity_Journey/
 │
-├── Week_01
-├── Week_02
-├── Week_03
-├── Week_04
-├── Week_05
-├── Week_06
-├── Week_07
-└── ...
+├── Week_01/
+├── Week_02/
+├── Week_03/
+├── Week_04/
+├── Week_05/
+├── Week_06/
+├── Week_07/
+├── Week_08/
+├── Week_09/
+└── Week_10/
 ```
 
-Each week contains:
+Each weekly folder contains the learning materials and practical activities documented during that period.
 
-- Daily study notes
-- Practical tasks
-- Reflections
-- Resources
-- Weekly assessments
+## Progress Tracker
 
----
+- Documented learning progress: Week 1–10
+- Latest documented activity: Threat Hunting — Suspicious Scheduled Tasks
+- 90-Day Cybersecurity Journey: Paused at Week 10
 
-# 🛠️ Related Repositories
+## Why This Repository?
 
-### 🛡️ SOC-Labs
-Hands-on SOC investigations, alert analysis, incident reports, and log analysis.
+This repository reflects my commitment to continuous learning and professional development in cybersecurity. It provides a record of the topics I have studied, exercises I have completed, and skills I have worked to develop.
 
-### 🎯 Threat-Hunting
-Threat hunting investigations using MITRE ATT&CK, IOC analysis, and detection techniques.
+I believe practical learning, consistency, and continuous improvement are essential to becoming a capable cybersecurity professional.
 
-### ☁️ Cloud-Security-Labs
-Azure security, Microsoft Sentinel, Microsoft Defender, and cloud monitoring exercises.
+## Connect With Me
+
+- **GitHub:** https://github.com/cyberwithfavour
+- **LinkedIn:** https://www.linkedin.com/in/favourokanu
 
 ---
 
-# 📈 Progress Tracker
-
-| Milestone | Status |
-|-----------|--------|
-| Start of Journey | ✅ |
-| Week 1 | ✅ |
-| Week 2 | ✅ |
-| Week 3 | ✅ |
-| Week 4 | ✅ |
-| Week 5 | ✅ |
-| Week 6 | ✅ |
-| Week 7 | 🔄 In Progress |
-| CompTIA Security+ | 🎯 In Progress |
-| 90-Day Challenge | 🚀 Ongoing |
-
----
-
-# 💡 Why This Repository?
-
-This repository is more than study notes.
-
-It documents my growth as I develop practical cybersecurity skills through continuous learning, hands-on exercises, and real-world security investigations.
-
-My aim is to demonstrate consistency, technical ability, and a genuine passion for cybersecurity.
-
----
-
-# 🤝 Connect With Me
-
-**GitHub:** https://github.com/cyberwithfavour
-
-**LinkedIn:** *(Add your LinkedIn profile URL)*
-
-**X (Twitter):** *(Add your X profile URL)*
-
----
-
-> *"Success in cybersecurity isn't built in one day—it's built one lesson, one lab, and one investigation at a time."*
+*Building my cybersecurity knowledge one lesson, one practical exercise, and one investigation at a time.*
